@@ -1,6 +1,6 @@
 // LIL ROD X — Portfolio
-// Replace hello@lilrodx.com with your real email to receive contact messages.
-const MY_EMAIL = "marcrodneyxx@gmail.com";
+// The contact form does not send email anywhere. It only shows a note
+// pointing visitors to the public streaming profiles.
 
 document.getElementById("year").textContent = new Date().getFullYear();
 
@@ -27,11 +27,6 @@ reveals.forEach((el) => revealObserver.observe(el));
 
 document.getElementById("contactForm").addEventListener("submit", (e) => {
   e.preventDefault();
-  const name = document.getElementById("contactName").value.trim();
-  const email = document.getElementById("contactEmail").value.trim();
-  const message = document.getElementById("contactMessage").value.trim();
-  const subject = encodeURIComponent("Portfolio message from " + name);
-  const body = encodeURIComponent(message + "\n\nFrom: " + name + " (" + email + ")");
   document.getElementById("formNote").hidden = false;
-  window.location.href = "mailto:" + MY_EMAIL + "?subject=" + subject + "&body=" + body;
+  e.target.reset();
 });

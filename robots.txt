@@ -1,4 +1,2 @@
 User-agent: *
-Allow: /
-
-Sitemap: https://lilrodx.github.io/Portfolio/sitemap.xml
+Disallow: /
