@@ -1,3 +1,3 @@
 # LIL ROD X — Portfolio
 
-Official portfolio of LIL ROD X — a young developer and melodic rap / Afro-trap artist.
+Official portfolio of LIL ROD X — melodic rap / Afro-trap artist.
