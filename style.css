@@ -75,6 +75,9 @@ img { display: block; max-width: 100%; }
 .track { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.3rem; display: flex; flex-direction: column; gap: 0.4rem; }
 .track span { color: var(--muted); font-size: 0.95rem; }
 .track a { color: var(--gold); font-weight: 700; text-decoration: none; margin-top: 0.4rem; }
+.track-featured { border-color: var(--gold); background: linear-gradient(180deg, #2e2415, var(--card)); margin-bottom: 1rem; }
+.track-featured strong { font-size: 1.4rem; letter-spacing: 0.04em; }
+.badge-new { background: var(--accent); color: #fff; padding: 0.35rem 0.8rem; border-radius: 999px; font-weight: 700; font-size: 0.8rem; letter-spacing: 0.08em; width: fit-content; }
 .hint { color: var(--muted); font-size: 0.95rem; }
 .contact-form { display: grid; gap: 1rem; max-width: 600px; margin-top: 1.5rem; }
 .contact-form label { display: grid; gap: 0.4rem; font-weight: 700; font-size: 0.9rem; letter-spacing: 0.05em; }
